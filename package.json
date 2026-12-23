@@ -23,7 +23,7 @@
   "license": "MIT",
   "dependencies": {
     "lodash": "^4.17.11",
-    "pg": "^7.8.0",
+    "pg": "^8.23.1",
     "pg-query-stream": "^2.0.0",
     "sql-formatter": "^2.3.2",
     "uuid": "^3.3.2"
